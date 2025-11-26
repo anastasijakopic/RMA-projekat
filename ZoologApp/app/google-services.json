@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "874969524356",
+    "project_id": "zoologapp",
+    "storage_bucket": "zoologapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874969524356:android:e0d01a972103add1f17ad1",
+        "android_client_info": {
+          "package_name": "com.example.zoologapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPmf2EJ2EPRDK4ZMZEN00z_Kt9mHPZmd0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
